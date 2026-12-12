@@ -115,17 +115,3 @@ function draw() {
     image(svg, drawing.x + wiggleX, drawing.y + wiggleY, drawingSize, drawingSize);
   }
 }
-
-// Reiniciar el fondo al presionar la tecla 'r'
-function keyPressed() {
-  const pressedKey = key.toLowerCase();
-
-  if (pressedKey === 'z') {
-    drawings.pop();
-    return false;
-  } else if (pressedKey === 'e') {
-    saveCanvas(`captura-${Date.now()}`, 'png');
-  } else if (pressedKey === 'r') {
-    background(backgroundColor);
-  }
-}
