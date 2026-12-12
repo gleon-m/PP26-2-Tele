@@ -76,12 +76,6 @@ function createInterfaceButtons() {
       svgSizeScale = scale;
     });
   });
-
-  const downloadButton = createButton('Descargar');
-  downloadButton.parent(controls);
-  downloadButton.mousePressed(() => {
-    saveCanvas(`afiche-${Date.now()}`, 'jpg');
-  });
 }
 
 // Dibujar el SVG en la posición del mouse con un poco de aleatoriedad
